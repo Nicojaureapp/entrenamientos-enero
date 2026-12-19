@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrenamientos · Enero</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#15283a;--mute:#66727e;--teal:#009795;--teal2:#007868;--dark:#00080a;--card:#eaf5f2;--line:#dfe6e8;--acc:#007868;--cone:var(--teal)}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,sans-serif;font-weight:600;line-height:1.15;margin:0;color:var(--ink);letter-spacing:.005em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 85% 0%,#0d3b3c 0%,#04191b 45%,var(--dark) 100%);color:#fff;padding:34px 0 24px;border-bottom:5px solid var(--teal)}
+header .wrap{position:relative;z-index:1}
+header svg.field{position:absolute;right:-60px;top:-10px;height:calc(100% + 20px);width:auto;opacity:.28;pointer-events:none}
+header h1{color:#fff}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:8px 0 0;max-width:60ch;color:#cfe3e2}
+.days{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.days a{color:#fff;text-decoration:none;border:2px solid #ffffffaa;border-radius:999px;padding:8px 16px;font-weight:600;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.days a small{font-weight:500;opacity:.85}
+.days a:hover,.days a:focus-visible{background:#ffffff33;outline:none}
+.days a[aria-current=page]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.days a.match{border-style:dashed}
+</style>
+<header>
+  <svg class="field" viewBox="0 0 300 240" aria-hidden="true"><g fill="none" stroke="#9fe3dc" stroke-width="2.5"><line x1="150" y1="0" x2="150" y2="240"/><circle cx="150" cy="120" r="70"/><circle cx="150" cy="120" r="4" fill="#9fe3dc"/></g></svg>
+  <div class="wrap">
+    <h1>Entrenamientos · Enero</h1>
+    <p>Cada día: actividad lúdica, activación y ejercicio con pelota. En las animaciones se ven los conos, los jugadores y la pelota.</p>
+    <nav class="days" id="nav" aria-label="Días"></nav>
+  </div>
+</header>
+
+<style>
+section.day{padding:30px 0 10px}
+.dayhead h2{font-size:clamp(32px,5vw,46px)}
+.dayhead p{margin:8px 0 0;color:var(--mute);max-width:66ch}
+.block{margin-top:28px}
+.block>h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--teal);padding-bottom:6px}
+.block>h3 span{font-family:Archivo,sans-serif;font-size:15px;font-weight:600;color:var(--acc)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.facts div{background:var(--card);border-radius:10px;padding:10px 14px}
+.facts b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:22px;line-height:1.1}
+.facts span{font-size:14px;color:var(--mute)}
+.var{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.block>h3+.var{border-top:0}
+@media(min-width:760px){.var{grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px}}
+.var img{width:100%;height:auto;border-radius:12px;display:block;background:#2f7d45}
+.var h4{font-family:Oswald,sans-serif;font-weight:600;font-size:21px;margin:0;color:var(--ink)}
+.time{display:inline-block;margin:4px 0 8px;font-weight:600;color:var(--acc)}
+.var ol{margin:0;padding-left:22px}
+.var li{margin:4px 0}
+.note{margin-top:12px;border-left:4px solid var(--teal);padding:8px 14px;background:var(--card);border-radius:0 8px 8px 0}
+.wide img{width:100%;max-width:760px;border-radius:12px;display:block;margin-top:14px}
+.soon{padding:22px;background:var(--card);border-radius:12px;color:var(--mute);margin-top:20px}
+h5{font:700 15px/1.2 Lato,sans-serif;color:var(--teal2);margin:20px 0 8px}
+.chips{margin:0;padding-left:22px}
+.chips li{margin:3px 0;font-weight:600}
+.chips li::marker{color:var(--cone)}
+.desc{margin:0;max-width:none;line-height:1.7;font-size:17px}
+details.dv{border:1px solid var(--line);border-radius:12px;margin-top:10px;background:var(--bg)}
+details.dv summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;min-height:48px;font:600 18px/1.2 Oswald,sans-serif;color:var(--ink)}
+details.dv summary::-webkit-details-marker{display:none}
+details.dv summary::after{content:"+";font:700 24px/1 Lato,sans-serif;color:var(--teal)}
+details.dv[open] summary::after{content:"−"}
+details.dv summary em{font:700 14px Lato,sans-serif;color:var(--acc);margin-left:auto}
+details.dv summary:focus-visible{outline:3px solid var(--cone);outline-offset:2px;border-radius:12px}
+details.dv .var{border-top:1px solid var(--line);padding:16px}
+.sum{background:var(--card);border-radius:14px;padding:18px 20px;margin-top:16px;border-top:4px solid var(--teal)}
+.sum .focus{margin:0 0 14px;font-size:18px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stats div{background:var(--bg);border-radius:10px;padding:10px 12px}
+.stats span{display:block;font-size:13px;color:var(--mute)}
+.stats b{display:block;font-family:Oswald,sans-serif;font-weight:600;font-size:22px;color:var(--teal2);line-height:1.2}
+@media(max-width:520px){.stats{grid-template-columns:minmax(0,1fr);gap:6px}.stats div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 12px}.stats b{font-size:18px}}
+.sum table{width:100%;border-collapse:collapse;font-size:15px}
+.sum th,.sum td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+.sum th{font-size:13px;color:var(--mute);font-weight:600}
+.sum td:nth-child(n+2),.sum th:nth-child(n+2){text-align:right;white-space:nowrap}
+.sum small{display:block;margin-top:8px;color:var(--mute);font-size:13px}
+footer{padding:26px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);margin-top:30px}
+</style>
+<main class="wrap" id="app"></main>
+<footer class="wrap">Preparación física: Nicolás Jaure. Los tiempos son de trabajo; sumá 1 o 2 minutos entre partes para explicar y acomodar.</footer>
+
+<script>
+{
+const sectores = {title:"Activación", time:"unos 10 min · 3 sectores",
+  intro:"Cancha de 11 dividida en 3 sectores. Los 9 grupos de 5 pasan juntos, en orden: movilidad, coordinación y aceleración, y pelota.",
+  img:"gifs/ec-cancha.png",
+  vars:[
+    {img:"gifs/ec-s1.gif", name:"Sector 1 · Movilidad", time:"3 min · 15 m",
+     steps:["Área grande, de lateral a lateral: 9 filas de 5, uno detrás del otro.","Sale el primero de cada fila a la vez; ida haciendo el ejercicio y vuelta trotando.","Sale el siguiente cuando el anterior va por la mitad."],
+     note:"Incluye trabajo preventivo: por ejemplo, desplazamiento lateral con la cadera bien abajo (aductores y glúteo)."},
+    {img:"gifs/ec-s2.gif", name:"Sector 2 · Coordinación y aceleración", time:"3 min · 10 m",
+     steps:["9 estaciones, cada una con 4 conitos en hilera.","Skipping lateral de costado por los conitos y aceleración de 10 m.","Vuelve trotando por el costado a su fila."]},
+    {img:"gifs/ec-s3.gif", name:"Sector 3 · Pelota: toque y voy", time:"3 min · 9 m",
+     steps:["Otra área grande: 9 grupos de 5, una pelota por grupo.","3 de un lado y 2 enfrente.","Pasa a la fila de enfrente y va atrás de esa fila."]}
+  ]};
+
+const days = [
+ {id:"dia-1", label:"Día 1", date:"Jueves 7 de enero",
+  load:"Medio-alta", summary:{"focus": "Frenos, cambios de dirección y control orientado.", "rows": [["Actividad lúdica", "3 min", "~100 m"], ["Activación (3 sectores)", "10 min", "~650 m"], ["Cuadrado de pases", "16 min", "~1.200 m"], ["Traslados y explicaciones", "4 min", "~100 m"]], "total": ["~33 min", "~2.000 m"]},
+  blocks:[
+   {title:"Actividad lúdica", time:"3 min", vars:[
+     {img:"gifs/ec-juego-jueves.gif", name:"Persecución", time:"3 min",
+      steps:["Mitad de cancha: 25 y 25 enfrentados a 1 m. Equipo 1 de un lado, equipo 2 del otro.","Cada equipo tiene su línea de conos 5 m detrás.","El profe dice un número: ese equipo persigue. El otro gira y corre a su línea; si lo tocan antes, queda atrapado."],
+      note:"Variantes de arranque: sentados, de espaldas o boca abajo."}]},
+   "sectores",
+   {main:true, title:"Ejercicio con pelota · Cuadrado de pases", time:"16 min",
+    chips:["Pase","Recepción y control orientado","Perfiles","Desaceleraciones (frenos)","Cambio de dirección","Cambio de ritmo","Desmarques","Percepción con 4 pelotas en simultáneo"],
+    desc:"Circuito de pase y seguimiento con 4 pelotas en simultáneo. Circulación exterior → interior → vértice exterior siguiente. El jugador exterior pasa al vértice interno correspondiente y ocupa esa posición. El interno realiza control orientado hacia el vértice siguiente, con perfil abierto, y pase cruzado a 2 toques, para luego incorporarse a la cola de esa fila. Se exige pase tenso con superficie interna, ajuste de apoyos previo a la recepción y orientación del primer control según el sentido de circulación. A la voz del profe se invierte el sentido para alternar perfil hábil y no hábil.",
+    facts:[["20 × 20 m","con un cuadrado interno de 5 × 5 m"],["12 jugadores","por estación: 2 por vértice exterior y 1 por vértice interior"],["4 pelotas","en circulación simultánea"],["4 × (2 + 2) min","cada variante, 2 min por sentido"]],
+    vars:[
+     {img:"gifs/d1-1-base.gif", name:"1. Base: pase y seguimiento", time:"2 min por sentido",
+      steps:["Pase exterior → interior y seguimiento al vértice interno.","Control orientado del interno hacia el vértice siguiente y pase cruzado a 2 toques.","Énfasis en la calidad del primer control y en la orientación corporal previa a la recepción."]},
+     {img:"gifs/d1-2-freno.gif", name:"2. Desaceleración y cambio de dirección", time:"2 min por sentido",
+      steps:["Tras el pase cruzado, el interno se desplaza hacia el cono central.","Desaceleración en 2 o 3 apoyos, cambio de dirección de 135° a 180° y aceleración hacia la cola de la fila.","Estímulo excéntrico de cuádriceps e isquiosurales en el frenado."],
+      note:"Material: un cono en el centro del cuadrado interno."},
+     {img:"gifs/d1-3-contramovimiento.gif", name:"3. Desmarque con contramovimiento", time:"2 min por sentido",
+      steps:["Antes de recibir, el interno realiza un contramovimiento de 2 a 3 m hacia el centro.","Freno y reaceleración hacia el vértice para generar línea de pase y espacio para el control orientado.","Sincronizar el desmarque con el momento del pase exterior."]},
+     {img:"gifs/d1-4-pique.gif", name:"4. Cambio de ritmo", time:"2 min por sentido",
+      steps:["Desplazamiento a intensidad media hasta el platillo, ubicado a mitad del recorrido.","Aceleración máxima, a velocidad de partido, en el tramo final hasta la cola de la fila."],
+      note:"Material: 4 platillos, uno a mitad de cada recorrido."}]}
+  ]},
+ {id:"dia-2", label:"Día 2", date:"Viernes 8 de enero",
+  load:"Alta", summary:{"focus": "Aceleraciones, conducción y paredes, con recorridos más largos.", "rows": [["Actividad lúdica", "3 min", "~100 m"], ["Activación (3 sectores)", "10 min", "~650 m"], ["Circuito de pases en Y", "9 min", "~750 m"], ["Traslados y explicaciones", "4 min", "~100 m"]], "total": ["~26 min", "~1.600 m"]},
+  blocks:[
+   {title:"Actividad lúdica", time:"3 min", vars:[
+     {img:"gifs/ec-juego-viernes.gif", name:"Tatetí en carrera", time:"3 min",
+      steps:["5 estaciones de 5 vs 5. Tatetí de 9 conos a 10 m de la salida.","Cada equipo tiene 3 pecheras. Sale uno, deja su pechera en un cono, vuelve y sale el siguiente.","Cuando ya están las 3, el que sale mueve una pechera suya a otro cono. Gana el primero que hace línea."],
+      note:"Material: 45 conos y 30 pecheras (15 de cada color)."}]},
+   "sectores",
+   {main:true, title:"Ejercicio con pelota · Circuito de pases en Y", time:"6 a 9 min",
+    chips:["Pase","Recepción y control orientado con giro","Conducción","Pared (1-2)","Pase al espacio","Desmarques","Perfiles","Aceleraciones y cambio de ritmo"],
+    desc:"Circuito técnico en Y con 2 pelotas: fila de inicio, pivote en el arquito a 10 m y dos filas laterales en diagonal a 10 m del pivote. La circulación alterna izquierda y derecha, por lo que se trabajan ambos perfiles sin cambiar la consigna. Regla de rotación: cada jugador sigue su pase. Sale una pelota nueva cuando el anterior llega al lateral.",
+    facts:[["10 m + 10 m","inicio → arquito y arquito → laterales"],["8 jugadores","3 en el inicio, 1 pivote y 2 por lateral"],["2 pelotas","en circulación"],["3 × 2-3 min","una serie por variante"]],
+    vars:[
+     {img:"gifs/d2-1-base.gif", name:"1. Base: pivote y apertura", time:"2 a 3 min",
+      steps:["Pase al pivote. El pivote recibe de espaldas, hace control orientado con giro con la pierna alejada del pase y abre al lateral.","El lateral conduce en línea recta hasta la altura del arquito y descarga a la fila de inicio."]},
+     {img:"gifs/d2-2-pared.gif", name:"2. Pared con el lateral", time:"2 a 3 min",
+      steps:["El pivote abre al lateral y ataca el espacio para la pared (1-2).","El lateral devuelve de primera al espacio, por delante del pivote, que recibe en carrera.","El pivote juega de primera al espacio del lateral, que ya inició el desmarque en profundidad, controla y descarga al inicio."]},
+     {img:"gifs/d2-3-doble-pared.gif", name:"3. Doble pared", time:"2 a 3 min",
+      steps:["Primera pared inicio-pivote: el pivote devuelve de primera en diagonal, al espacio.","El jugador de inicio ataca la pelota y cambia la orientación del juego hacia el lateral, para luego ocupar el arquito.","Segunda pared pivote-lateral, como en la variante 2. Exige lectura del momento del pase y desmarques sincronizados."]}]}
+  ]},
+ {id:"dia-3", label:"Día 3", date:"Sábado 9 de enero",
+  load:"Baja-media", summary:{"focus": "Reacción, conservación de la pelota y presión tras pérdida.", "rows": [["Actividad lúdica", "3 min", "~80 m"], ["Activación (3 sectores)", "10 min", "~650 m"], ["Rondo 5 + 1 vs 3", "15 min", "~800 m"], ["Traslados y explicaciones", "4 min", "~100 m"]], "total": ["~32 min", "~1.600 m"]},
+  blocks:[
+   {title:"Actividad lúdica", time:"3 min", vars:[
+     {img:"gifs/ec-juego-sabado.gif", name:"Cambio de cono", time:"3 min",
+      steps:["45 conos en 9 hileras de 5, a 3 m. 50 jugadores: 45 en un cono y 5 sin cono.","Los 5 sin cono se mueven libres entre los conos.","Al pitazo, todos cambian a un cono de otra hilera. Los que quedan sin cono hacen 5 burpees y siguen libres."]}]},
+   "sectores",
+   {main:true, title:"Ejercicio con pelota · Rondo 5 + 1 vs 3", time:"15 min",
+    chips:["Conservación de la pelota","Pase interior (filtrado)","Juego a 1 y 2 toques","Perfiles","Desmarques","Superioridad numérica","Presión tras pérdida","Transiciones"],
+    desc:"Rondo de posesión 5 + 1 vs 3 en 16 × 16 m. Equipo en posesión: 5 jugadores perimetrales y un comodín interior (superioridad 6 vs 3). Objetivo: filtrar pases al comodín y descargar a 1 o 2 toques. Los perimetrales ajustan su posición de forma continua para ofrecer línea de pase. Defensores: interceptar y, tras la recuperación, conservar 5 pases a un máximo de 2 toques en el 3 vs 1 interior. Rotación del trío defensor cada 45 segundos.",
+    facts:[["16 × 16 m","un cuadrado por rondo"],["9 por rondo","5 rondos con 45; con 50, 6 + 1 vs 3"],["45 s","cada trío defensor; 6 turnos por variante"],["2 o 3 pelotas","por rondo, al costado"]],
+    vars:[
+     {img:"gifs/d3-1-base.gif", name:"1. Base: posesión y pase interior", time:"4:30",
+      steps:["Circulación perimetral buscando el pase interior al comodín, con descarga a 1 o 2 toques.","Tras la recuperación, los defensores deben conservar 5 pases a 2 toques en el 3 vs 1 interior; solo presiona el comodín. Con 5 pases suman un punto y devuelven la pelota al perímetro."]},
+     {img:"gifs/d3-2-reaccion.gif", name:"2. Reacción tras pérdida", time:"4:30",
+      steps:["Misma consigna que la base.","Ante la pérdida, ingresan los 2 perimetrales más cercanos a presionar junto al comodín (3 vs 3 interior) hasta recuperar.","Tras la recuperación, salida al perímetro y repliegue de los 2 a sus posiciones."]},
+     {img:"gifs/d3-3-rotativo-reaccion.gif", name:"3. Comodín dinámico + reacción tras pérdida", time:"4:30",
+      steps:["Tras su pase al perímetro, el comodín sale y el receptor ingresa en conducción, asumiendo el rol de comodín.","Se mantienen las reglas de transición de la variante 2."]}],
+    note:"Rotación del trío: se numeran del 1 al 9 y entran de a 3 en orden. Al grito de «¡cambio!» los 3 de adentro le pasan las pecheras a los siguientes y salen a su lugar afuera. Con 10 por rondo se cuenta igual, del 1 al 10, siguiendo la vuelta."}
+  ]},
+ {id:"partido-1", label:"Partido", date:"Lunes 11 de enero", match:true},
+ {id:"partido-2", label:"Partido", date:"Miércoles 13 de enero", match:true}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const varHTML = v => `
+  <article class="var">
+    <img src="${v.img}" alt="Animación: ${esc(v.name)}" loading="lazy">
+    <div><h4>${esc(v.name)}</h4><span class="time">${esc(v.time)}</span>
+      <ol>${v.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+      ${v.note ? `<div class="note">${esc(v.note)}</div>` : ""}
+    </div>
+  </article>`;
+const blockHTML = b => {
+  if (b === "sectores") b = sectores;
+  if (b.main) return `<div class="block main">
+    <h3>${esc(b.title)} <span>${esc(b.time)}</span></h3>
+    <h5>Contenidos</h5>
+    <ul class="chips">${b.chips.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
+    <h5>Descripción técnica</h5>
+    <p class="desc">${esc(b.desc)}</p>
+    <div class="facts">${b.facts.map(f => `<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("")}</div>
+    <h5>Variantes</h5>
+    ${b.vars.map(v => `<details class="dv"><summary><span>${esc(v.name)}</span><em>${esc(v.time)}</em></summary>${varHTML(v)}</details>`).join("")}
+    ${b.note ? `<div class="note">${esc(b.note)}</div>` : ""}
+  </div>`;
+  return `<div class="block">
+    <h3>${esc(b.title)}${b.time ? ` <span>${esc(b.time)}</span>` : ""}</h3>
+    ${b.intro ? `<p>${esc(b.intro)}</p>` : ""}
+    ${b.img ? `<div class="wide"><img src="${b.img}" alt="Cancha de 11 dividida en 3 sectores"></div>` : ""}
+    ${b.vars.map(varHTML).join("")}
+    ${b.note ? `<div class="note">${esc(b.note)}</div>` : ""}
+  </div>`;
+};
+document.getElementById("nav").innerHTML = days.map(d =>
+  `<a href="#${d.id}" class="${d.match ? "match" : ""}">${esc(d.label)} <small>· ${esc(d.date)}</small></a>`).join("");
+document.getElementById("app").innerHTML = days.map(d => `
+  <section class="day" id="${d.id}" hidden>
+    <div class="dayhead"><h2>${esc(d.label)} · ${esc(d.date)}</h2></div>
+    ${d.summary ? `<div class="sum">
+      <p class="focus">${esc(d.summary.focus)}</p>
+      <div class="stats">
+        <div><span>Carga</span><b>${esc(d.load)}</b></div>
+        <div><span>Tiempo total</span><b>${esc(d.summary.total[0])}</b></div>
+        <div><span>Metros por jugador</span><b>${esc(d.summary.total[1])}</b></div>
+      </div>
+      <table><thead><tr><th>Parte</th><th>Tiempo</th><th>Metros por jugador</th></tr></thead>
+      <tbody>${d.summary.rows.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}</tbody></table>
+      <small>Estimación por jugador de la parte de preparación física, sin el bloque de los DT.</small>
+    </div>` : ""}
+    ${d.match ? `<div class="soon">La entrada en calor del partido se suma acá cuando esté armada.</div>` : d.blocks.map(blockHTML).join("")}
+  </section>`).join("");
+
+function show() {
+  const id = (location.hash || "").slice(1);
+  const cur = days.some(d => d.id === id) ? id : "dia-1";
+  document.querySelectorAll("section.day").forEach(s => s.hidden = s.id !== cur);
+  document.querySelectorAll("#nav a").forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + cur));
+  document.querySelectorAll('#nav a[aria-current]').forEach(a => a.setAttribute("aria-current", "page"));
+}
+addEventListener("hashchange", () => { show(); scrollTo({top: 0}); });
+show();
+}
+</script>
+</body>
+</html>
